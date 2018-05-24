@@ -15,7 +15,7 @@ Welcome to the code-is-science wiki!
 
 ## Building CSS
 
-Assuming you have a less compiler installed, in the command line, run `lessc style.less style.css` from the `themes/codeisscience/static/css` directory. 
+Assuming you have a less compiler installed, in the command line, navigate to the `themes/codeisscience/static/css` directory and run `lessc style.less style.css`.
 
 ## Folder structure
 
